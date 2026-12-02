@@ -35,7 +35,7 @@ The demo now opens with a **Start Here** vocabulary panel that defines block, ke
 5. **Kuznyechik** — the S-box transparency controversy documented (Biryukov, Perrin & Udovenko, EUROCRYPT 2016; Perrin, IACR ToSC 2019).
 6. **Kalyna-128/256** — Ukraine's replacement for the Soviet-era GOST 28147-89 it shared with Russia, chosen by an open competition modelled on AES and NESSIE; the only cipher here that whitens with addition modulo 2⁶⁴ rather than XOR, and the only one offering wider blocks.
 7. **BelT-256** — Belarus's state standard, and the demo's clearest case of the difference between *unbroken* and *well-studied*: no published concern about its design, and very little independent cryptanalysis either. Also the place the key-expansion trap is shown — 256-bit key schedule, 128 bits of entropy.
-8. **SEED** — Korea's older cipher, driven in CBC because that is the mode KISA's own distribution exposes, plus the ecosystem lesson: a cipher no browser implemented was carried by a Microsoft ActiveX plug-in that pinned the Korean consumer web to one browser for over a decade.
+8. **SEED** — Korea's older cipher. The panel uses the `kisa-seed` npm package's CBC interface. [RFC 5669 §2](https://www.rfc-editor.org/rfc/rfc5669.html#section-2) separately specifies SEED-CCM and SEED-GCM for SRTP. The exhibit also discusses Korea's use of Microsoft ActiveX plug-ins for compatibility.
 9. **Avalanche Effect** — flip one input bit, watch about 50% of ciphertext bits change.
 10. **ECB vs CBC** — the raw-block hex view *and* the actual **"ECB penguin" image demonstration**: a small picture is encrypted with a real block cipher, and the ECB ghost survives while CBC turns it to noise.
 11. **Seven-Way Comparison** — a comparison table with a decision tree.

@@ -23,7 +23,7 @@ export function utf8ToBytes(str: string): Uint8Array {
 }
 
 export function bytesToUtf8(bytes: Uint8Array): string {
-  return new TextDecoder().decode(bytes);
+  return new TextDecoder('utf-8', { ignoreBOM: true }).decode(bytes);
 }
 
 export function randomBytes(n: number): Uint8Array {

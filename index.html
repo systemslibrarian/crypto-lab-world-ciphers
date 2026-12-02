@@ -920,9 +920,10 @@
       <div class="callout">
         <strong>💡 Why this matters</strong>
         <p>SEED is still permitted in Korean systems and still appears in legacy financial software,
-        so engineers working on Korean integrations meet it. Treat it the way you would any
-        128-bit-key, no-AEAD-mode legacy cipher: fine to interoperate with, not what you would
-        choose for new data at rest.</p>
+        so engineers working on Korean integrations meet it. This panel uses SEED-CBC for
+        interoperability practice. CBC gives confidentiality when used correctly and needs
+        separate authentication. <a href="https://www.rfc-editor.org/rfc/rfc5669.html#section-2">RFC
+        5669 §2</a> separately specifies the authenticated modes SEED-CCM and SEED-GCM for SRTP.</p>
       </div>
     </section>
 

@@ -363,6 +363,22 @@ test('every cipher, key size and mode round-trips encrypt then decrypt', async (
   expect(new Set(ciphertexts.values()).size).toBe(ciphertexts.size);
 });
 
+test('all seven cipher panels preserve leading U+FEFF in recovered and copied text', async ({ page, context }) => {
+  await context.grantPermissions(['clipboard-read', 'clipboard-write']);
+  const plaintext = '\uFEFFLibrary notice café 📖';
+  for (const { id } of PANELS) {
+    await page.locator(`#${id}-plaintext`).fill(plaintext);
+    await page.locator(`#${id}-encrypt`).click();
+    await page.locator(`#${id}-decrypt`).click();
+    const output = page.locator(`#${id}-output`);
+    expect(await output.locator('.plaintext-result').textContent(), id).toBe(plaintext);
+    const copy = output.getByRole('button', { name: 'Copy Recovered plaintext', exact: true });
+    await copy.click();
+    await expect(copy).toHaveText('Copied');
+    expect(await page.evaluate(() => navigator.clipboard.readText()), id).toBe(plaintext);
+  }
+});
+
 test('ECB is deterministic and any plaintext change changes the ciphertext', async ({ page }) => {
   await page.locator('#cam-mode').selectOption('ecb');
   await page.locator('#cam-encrypt').click();

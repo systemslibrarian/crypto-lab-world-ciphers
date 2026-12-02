@@ -687,13 +687,9 @@ $('belt-decrypt').addEventListener('click', () => {
 });
 
 // Exhibit 7: SEED
-// SEED is the one panel here driven in CBC rather than ECB, because that is the
-// only mode kisa-seed exposes: its raw-block helpers need a KISA_SEED_KEY the
-// package does not export. That is not a workaround so much as the shape of the
-// real thing — KISA's reference distribution is a CBC API, and it is CBC that
-// Korean deployments actually ran. The IV therefore gets its own field, exactly
-// like Camellia's CBC row, and the KAT panel reaches the raw block cipher by a
-// separate route (see `seedBlockEncrypt` in registry.ts).
+// This panel uses the kisa-seed npm package's CBC interface and shows the IV
+// separately. The KAT panel uses `seedBlockEncrypt` in registry.ts. RFC 5669
+// also specifies SEED-CCM and SEED-GCM for SRTP; this panel implements CBC.
 const seedKey = $('seed-key') as HTMLInputElement;
 const seedIv = $('seed-iv') as HTMLInputElement;
 const seedPlaintext = $('seed-plaintext') as HTMLInputElement;
