@@ -5,7 +5,9 @@
   "main": "index.js",
   "scripts": {
     "dev": "vite",
-    "build": "npm run test:publish-request && tsc --noEmit && vite build",
+    "build": "npm run test:publish-request && npm run reading:check && tsc --noEmit && vite build",
+    "reading:check": "node scripts/reading-sync.mjs check",
+    "reading:write": "node scripts/reading-sync.mjs write",
     "preview": "vite preview",
     "test": "vitest run",
     "test:a11y": "playwright test",

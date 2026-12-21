@@ -1,0 +1,83 @@
+{
+  "checkedUtc": "2026-12-21T01:51:02.784335+00:00",
+  "scope": "Bibliographic DOI, edition and attribution verification for the existing Camellia, ARIA, Kuznyechik and SEED cipher-specification references. No attack/hardness analysis or scientific review; full rollout states remain unchanged.",
+  "catalogSearches": [
+    "For all four RFCs: DOI column N1:N62480 and official source column K1:K62480 searched in bounded chunks; titles searched in B30001:B62480. Identities unresolved."
+  ],
+  "records": [
+    {
+      "catalogId": null,
+      "catalogIdentityStatus": "unresolved; no absence or ownership claim",
+      "doi": "10.17487/RFC3713",
+      "crossrefDoi": "10.17487/rfc3713",
+      "title": "A Description of the Camellia Encryption Algorithm",
+      "authors": [
+        "M. Matsui",
+        "J. Nakajima",
+        "S. Moriai"
+      ],
+      "editors": [],
+      "year": 2004,
+      "publisher": "RFC Editor",
+      "crossrefPages": null,
+      "officialSource": "https://www.rfc-editor.org/info/rfc3713",
+      "crossrefSource": "https://api.crossref.org/works/10.17487/RFC3713"
+    },
+    {
+      "catalogId": null,
+      "catalogIdentityStatus": "unresolved; no absence or ownership claim",
+      "doi": "10.17487/RFC5794",
+      "crossrefDoi": "10.17487/rfc5794",
+      "title": "A Description of the ARIA Encryption Algorithm",
+      "authors": [
+        "J. Lee",
+        "J. Lee",
+        "J. Kim",
+        "D. Kwon",
+        "C. Kim"
+      ],
+      "editors": [],
+      "year": 2010,
+      "publisher": "RFC Editor",
+      "crossrefPages": null,
+      "officialSource": "https://www.rfc-editor.org/info/rfc5794",
+      "crossrefSource": "https://api.crossref.org/works/10.17487/RFC5794"
+    },
+    {
+      "catalogId": null,
+      "catalogIdentityStatus": "unresolved; no absence or ownership claim",
+      "doi": "10.17487/RFC7801",
+      "crossrefDoi": "10.17487/rfc7801",
+      "title": "GOST R 34.12-2015: Block Cipher \"Kuznyechik\"",
+      "authors": [],
+      "editors": [
+        "V. Dolmatov"
+      ],
+      "year": 2016,
+      "publisher": "RFC Editor",
+      "crossrefPages": null,
+      "officialSource": "https://www.rfc-editor.org/info/rfc7801",
+      "crossrefSource": "https://api.crossref.org/works/10.17487/RFC7801"
+    },
+    {
+      "catalogId": null,
+      "catalogIdentityStatus": "unresolved; no absence or ownership claim",
+      "doi": "10.17487/RFC4269",
+      "crossrefDoi": "10.17487/rfc4269",
+      "title": "The SEED Encryption Algorithm",
+      "authors": [
+        "H.J. Lee",
+        "S.J. Lee",
+        "J.H. Yoon",
+        "D.H. Cheon",
+        "J.I. Lee"
+      ],
+      "editors": [],
+      "year": 2005,
+      "publisher": "RFC Editor",
+      "crossrefPages": null,
+      "officialSource": "https://www.rfc-editor.org/info/rfc4269",
+      "crossrefSource": "https://api.crossref.org/works/10.17487/RFC4269"
+    }
+  ]
+}

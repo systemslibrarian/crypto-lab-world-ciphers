@@ -1,3 +1,21 @@
+#further-reading {
+  max-width: 1168px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background-color: var(--bg-card);
+  color: var(--text-primary);
+  line-height: 1.6;
+}
+#further-reading p, #further-reading ul { margin-top: 0.75rem; }
+#further-reading ul { padding-left: 1.25rem; }
+#further-reading li + li { margin-top: 0.75rem; }
+#further-reading a { color: var(--accent); overflow-wrap: anywhere; }
+@media (max-width: 1200px) {
+  #further-reading { margin-left: 1rem; margin-right: 1rem; }
+}
+
 /* ===== CSS Variables: Dark Theme (default) ===== */
 :root,
 [data-theme="dark"] {

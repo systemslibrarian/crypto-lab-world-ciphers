@@ -100,6 +100,28 @@ npm install
 npm run dev
 ```
 
+## Further reading
+
+The visible reading section sits outside `<main>`, before the footer. Its four RFC
+citations and this list are generated from `src/reading.json`; the build checks
+both copies. The existing sources for the other cipher panels and research notes
+remain in place. DOI metadata, years and editor roles were checked against
+Crossref and the RFC Editor on **21 December 2026 UTC**.
+
+<!-- BEGIN GENERATED FURTHER READING -->
+
+- **Camellia panel.** M. Matsui, J. Nakajima, S. Moriai. A Description of the Camellia Encryption Algorithm. RFC 3713, RFC Editor, 2004. [doi:10.17487/RFC3713](https://doi.org/10.17487/RFC3713). Appendix A supplies the published test vectors used in the panel.
+- **ARIA panel.** J. Lee, J. Lee, J. Kim, D. Kwon, C. Kim. A Description of the ARIA Encryption Algorithm. RFC 5794, RFC Editor, 2010. [doi:10.17487/RFC5794](https://doi.org/10.17487/RFC5794). Defines ARIA and its published test vectors.
+- **Kuznyechik panel.** V. Dolmatov (ed.). GOST R 34.12-2015: Block Cipher "Kuznyechik". RFC 7801, RFC Editor, 2016. [doi:10.17487/RFC7801](https://doi.org/10.17487/RFC7801). Reference for the cipher definition and official test-vector checks.
+- **SEED panel.** H.J. Lee, S.J. Lee, J.H. Yoon, D.H. Cheon, J.I. Lee. The SEED Encryption Algorithm. RFC 4269, RFC Editor, 2005. [doi:10.17487/RFC4269](https://doi.org/10.17487/RFC4269). Appendix B supplies the official SEED test vectors.
+
+<!-- END GENERATED FURTHER READING -->
+
+The four Master Catalog identities remain unresolved after bounded DOI, title and
+source-URL searches. Publisher DOI metadata is verified; no catalog IDs are
+invented. The [verification record](docs/doi-verification.json) records the scope.
+This citation update does not complete the full literature/Accuracy rollout pass.
+
 ## Related Demos
 - [crypto-lab-world-hashes](https://systemslibrarian.github.io/crypto-lab-world-hashes/) — the hashing counterpart: SM3, Streebog, and Kupyna national hash standards.
 - [crypto-lab-aes-modes](https://systemslibrarian.github.io/crypto-lab-aes-modes/) — block-cipher modes (ECB/CBC/GCM) and why authenticated encryption matters.

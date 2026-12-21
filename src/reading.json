@@ -1,0 +1,72 @@
+[
+  {
+    "authors": [
+      "M. Matsui",
+      "J. Nakajima",
+      "S. Moriai"
+    ],
+    "editors": [],
+    "title": "A Description of the Camellia Encryption Algorithm",
+    "publisher": "RFC Editor",
+    "year": 2004,
+    "doi": "10.17487/RFC3713",
+    "catalogId": null,
+    "identifier": "RFC 3713",
+    "label": "Camellia panel",
+    "note": "Appendix A supplies the published test vectors used in the panel.",
+    "checkedUtc": "2026-12-21"
+  },
+  {
+    "authors": [
+      "J. Lee",
+      "J. Lee",
+      "J. Kim",
+      "D. Kwon",
+      "C. Kim"
+    ],
+    "editors": [],
+    "title": "A Description of the ARIA Encryption Algorithm",
+    "publisher": "RFC Editor",
+    "year": 2010,
+    "doi": "10.17487/RFC5794",
+    "catalogId": null,
+    "identifier": "RFC 5794",
+    "label": "ARIA panel",
+    "note": "Defines ARIA and its published test vectors.",
+    "checkedUtc": "2026-12-21"
+  },
+  {
+    "authors": [],
+    "editors": [
+      "V. Dolmatov"
+    ],
+    "title": "GOST R 34.12-2015: Block Cipher \"Kuznyechik\"",
+    "publisher": "RFC Editor",
+    "year": 2016,
+    "doi": "10.17487/RFC7801",
+    "catalogId": null,
+    "identifier": "RFC 7801",
+    "label": "Kuznyechik panel",
+    "note": "Reference for the cipher definition and official test-vector checks.",
+    "checkedUtc": "2026-12-21"
+  },
+  {
+    "authors": [
+      "H.J. Lee",
+      "S.J. Lee",
+      "J.H. Yoon",
+      "D.H. Cheon",
+      "J.I. Lee"
+    ],
+    "editors": [],
+    "title": "The SEED Encryption Algorithm",
+    "publisher": "RFC Editor",
+    "year": 2005,
+    "doi": "10.17487/RFC4269",
+    "catalogId": null,
+    "identifier": "RFC 4269",
+    "label": "SEED panel",
+    "note": "Appendix B supplies the official SEED test vectors.",
+    "checkedUtc": "2026-12-21"
+  }
+]
