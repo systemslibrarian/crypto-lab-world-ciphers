@@ -138,6 +138,8 @@
 </script>
   <a class="skip-link" href="#content">Skip to content</a>
   <button id="theme-toggle" type="button" aria-label="Switch to light mode">🌙</button>
+  <!-- One content column: the hero, <main>, then Further reading, Related demos and the verse. -->
+  <div class="page-column">
   <header class="cl-hero">
     <div class="cl-hero-main">
       <h1 class="cl-hero-title">World Ciphers</h1>
@@ -151,20 +153,22 @@
   </header>
 
   <main id="content" tabindex="-1">
-    <nav class="exhibit-nav" aria-label="Cipher exhibits">
-      <a href="#primer">🧭 Start Here</a>
-      <a href="#verify">✅ Verified</a>
-      <a href="#exhibit-1">🇯🇵 Camellia</a>
-      <a href="#exhibit-2">🇰🇷 ARIA</a>
-      <a href="#exhibit-3">🇨🇳 SM4</a>
-      <a href="#exhibit-4">🇷🇺 Kuznyechik</a>
-      <a href="#exhibit-5">🇺🇦 Kalyna</a>
-      <a href="#exhibit-6">🇧🇾 BelT</a>
-      <a href="#exhibit-7">🇰🇷 SEED</a>
-      <a href="#exhibit-8">🌊 Avalanche</a>
-      <a href="#exhibit-9">🧩 ECB vs CBC</a>
-      <a href="#exhibit-10">📊 Comparison</a>
-      <a href="#national-standards">National standards</a>
+    <nav class="exhibit-nav exhibit-strip" aria-label="Exhibits">
+      <ol role="list">
+        <li><a class="exhibit-strip-item" href="#primer"><span class="exhibit-strip-num" aria-hidden="true">01</span> Start Here</a></li>
+        <li><a class="exhibit-strip-item" href="#verify"><span class="exhibit-strip-num" aria-hidden="true">02</span> Verified</a></li>
+        <li><a class="exhibit-strip-item" href="#exhibit-1"><span class="exhibit-strip-num" aria-hidden="true">03</span> Camellia</a></li>
+        <li><a class="exhibit-strip-item" href="#exhibit-2"><span class="exhibit-strip-num" aria-hidden="true">04</span> ARIA</a></li>
+        <li><a class="exhibit-strip-item" href="#exhibit-3"><span class="exhibit-strip-num" aria-hidden="true">05</span> SM4</a></li>
+        <li><a class="exhibit-strip-item" href="#exhibit-4"><span class="exhibit-strip-num" aria-hidden="true">06</span> Kuznyechik</a></li>
+        <li><a class="exhibit-strip-item" href="#exhibit-5"><span class="exhibit-strip-num" aria-hidden="true">07</span> Kalyna</a></li>
+        <li><a class="exhibit-strip-item" href="#exhibit-6"><span class="exhibit-strip-num" aria-hidden="true">08</span> BelT</a></li>
+        <li><a class="exhibit-strip-item" href="#exhibit-7"><span class="exhibit-strip-num" aria-hidden="true">09</span> SEED</a></li>
+        <li><a class="exhibit-strip-item" href="#exhibit-8"><span class="exhibit-strip-num" aria-hidden="true">10</span> Avalanche</a></li>
+        <li><a class="exhibit-strip-item" href="#exhibit-9"><span class="exhibit-strip-num" aria-hidden="true">11</span> ECB vs CBC</a></li>
+        <li><a class="exhibit-strip-item" href="#exhibit-10"><span class="exhibit-strip-num" aria-hidden="true">12</span> Comparison</a></li>
+        <li><a class="exhibit-strip-item" href="#national-standards"><span class="exhibit-strip-num" aria-hidden="true">13</span> National standards</a></li>
+      </ol>
     </nav>
 
     <!-- ============================================================ -->
@@ -1297,29 +1301,34 @@
 
 <section id="further-reading" aria-labelledby="further-reading-title">
     <h2 id="further-reading-title">Further reading</h2>
-    <p>These RFCs document the Camellia, ARIA, Kuznyechik and SEED panels.</p>
+    <p>The research papers and specifications behind this lab: where each construction comes from, the attacks and analyses that test it, and the standards it follows. Each note says what that source adds to this lab.</p>
     <ul role="list">
-      <li role="listitem"><strong>Camellia panel.</strong> M. Matsui, J. Nakajima, S. Moriai. A Description of the Camellia Encryption Algorithm. RFC 3713, RFC Editor, 2004. <a href="https://doi.org/10.17487/RFC3713" target="_blank" rel="noopener noreferrer">doi:10.17487/RFC3713</a>. Appendix A supplies the published test vectors used in the panel.</li>
-      <li role="listitem"><strong>ARIA panel.</strong> J. Lee, J. Lee, J. Kim, D. Kwon, C. Kim. A Description of the ARIA Encryption Algorithm. RFC 5794, RFC Editor, 2010. <a href="https://doi.org/10.17487/RFC5794" target="_blank" rel="noopener noreferrer">doi:10.17487/RFC5794</a>. Defines ARIA and its published test vectors.</li>
-      <li role="listitem"><strong>Kuznyechik panel.</strong> V. Dolmatov (ed.). GOST R 34.12-2015: Block Cipher &quot;Kuznyechik&quot;. RFC 7801, RFC Editor, 2016. <a href="https://doi.org/10.17487/RFC7801" target="_blank" rel="noopener noreferrer">doi:10.17487/RFC7801</a>. Reference for the cipher definition and official test-vector checks.</li>
-      <li role="listitem"><strong>SEED panel.</strong> H.J. Lee, S.J. Lee, J.H. Yoon, D.H. Cheon, J.I. Lee. The SEED Encryption Algorithm. RFC 4269, RFC Editor, 2005. <a href="https://doi.org/10.17487/RFC4269" target="_blank" rel="noopener noreferrer">doi:10.17487/RFC4269</a>. Appendix B supplies the official SEED test vectors.</li>
+      <li><strong>Camellia panel.</strong> M. Matsui, J. Nakajima, S. Moriai. A Description of the Camellia Encryption Algorithm. RFC 3713, RFC Editor, 2004. <a href="https://doi.org/10.17487/RFC3713" target="_blank" rel="noopener noreferrer">doi:10.17487/RFC3713</a>. Appendix A supplies the published test vectors used in the panel.</li>
+      <li><strong>ARIA panel.</strong> J. Lee, J. Lee, J. Kim, D. Kwon, C. Kim. A Description of the ARIA Encryption Algorithm. RFC 5794, RFC Editor, 2010. <a href="https://doi.org/10.17487/RFC5794" target="_blank" rel="noopener noreferrer">doi:10.17487/RFC5794</a>. Defines ARIA and its published test vectors.</li>
+      <li><strong>Kuznyechik panel.</strong> V. Dolmatov (ed.). GOST R 34.12-2015: Block Cipher &quot;Kuznyechik&quot;. RFC 7801, RFC Editor, 2016. <a href="https://doi.org/10.17487/RFC7801" target="_blank" rel="noopener noreferrer">doi:10.17487/RFC7801</a>. Reference for the cipher definition and official test-vector checks.</li>
+      <li><strong>SEED panel.</strong> H.J. Lee, S.J. Lee, J.H. Yoon, D.H. Cheon, J.I. Lee. The SEED Encryption Algorithm. RFC 4269, RFC Editor, 2005. <a href="https://doi.org/10.17487/RFC4269" target="_blank" rel="noopener noreferrer">doi:10.17487/RFC4269</a>. Appendix B supplies the official SEED test vectors.</li>
     </ul>
   </section>
 
 <!-- END GENERATED FURTHER READING -->
+  <!-- BEGIN GENERATED RELATED DEMOS -->
 
-  <!-- No opacity here: dimming the muted text color drops it below WCAG AA contrast. -->
-  <footer>
-    <p class="footer-related">
-      Related demos:
-      <a href="https://systemslibrarian.github.io/crypto-lab-world-hashes/">crypto-lab-world-hashes</a> ·
-      <a href="https://systemslibrarian.github.io/crypto-lab-aes-modes/">crypto-lab-aes-modes</a> ·
-      <a href="https://systemslibrarian.github.io/crypto-lab-iron-serpent/">crypto-lab-iron-serpent</a> ·
-      <a href="https://systemslibrarian.github.io/crypto-lab-chacha20-stream/">crypto-lab-chacha20-stream</a> ·
-      <a href="https://systemslibrarian.github.io/crypto-lab-ascon/">crypto-lab-ascon</a>
-    </p>
-    Whether you eat or drink or whatever you do, do it all for the glory of God. — 1 Corinthians 10:31
+<nav class="related-demos" aria-labelledby="related-demos-title">
+    <h2 id="related-demos-title">Related demos</h2>
+    <ul role="list">
+      <li><a href="https://systemslibrarian.github.io/crypto-lab-world-hashes/">World Hashes</a></li>
+      <li><a href="https://systemslibrarian.github.io/crypto-lab-aes-modes/">AES Modes</a></li>
+      <li><a href="https://systemslibrarian.github.io/crypto-lab-iron-serpent/">Iron Serpent</a></li>
+      <li><a href="https://systemslibrarian.github.io/crypto-lab-chacha20-stream/">ChaCha20 Stream</a></li>
+      <li><a href="https://systemslibrarian.github.io/crypto-lab-ascon/">Ascon</a></li>
+    </ul>
+  </nav>
+
+<!-- END GENERATED RELATED DEMOS -->
+  <footer class="scripture-footer">
+    <p>So whether you eat or drink or whatever you do, do it all for the glory of God. — 1 Corinthians 10:31</p>
   </footer>
+  </div>
 
   <script type="module" src="/src/main.ts"></script>
 </body>

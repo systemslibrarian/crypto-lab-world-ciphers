@@ -1,21 +1,3 @@
-#further-reading {
-  max-width: 1168px;
-  margin: 2rem auto;
-  padding: 1.5rem;
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  background-color: var(--bg-card);
-  color: var(--text-primary);
-  line-height: 1.6;
-}
-#further-reading p, #further-reading ul { margin-top: 0.75rem; }
-#further-reading ul { padding-left: 1.25rem; }
-#further-reading li + li { margin-top: 0.75rem; }
-#further-reading a { color: var(--accent); overflow-wrap: anywhere; }
-@media (max-width: 1200px) {
-  #further-reading { margin-left: 1rem; margin-right: 1rem; }
-}
-
 /* ===== CSS Variables: Dark Theme (default) ===== */
 :root,
 [data-theme="dark"] {
@@ -34,10 +16,9 @@
   --accent-dim: rgba(99, 179, 237, 0.15);
   /* Ink for text painted ON the --accent-dim tint rather than on a panel.
      --accent itself is only 4.25:1 there in the light theme (it is 5.29:1 on the
-     dark tint), so the two places that pair them — .exhibit-nav a:hover and the
-     S-box grid's hot row/column headers — need an ink a step further from the
-     surface. Moving toward the light end in dark and the dark end in light gets
-     both to 6.2:1 or better. */
+     dark tint), so the place that pairs them — the S-box grid's hot row/column
+     headers — needs an ink a step further from the surface. Moving toward the
+     light end in dark and the dark end in light gets both to 6.2:1 or better. */
   --accent-on-dim: #90cdf4;
   --border: #2d3748;
   /* Every CONTROL BOUNDARY on the page (WCAG 2.1 SC 1.4.11). select / input /
@@ -168,9 +149,13 @@ body {
 .cl-hero-why-text{margin:.35rem 0 0;font-size:.95rem;line-height:1.5;color:var(--text-primary);}
 @media (max-width:640px){.cl-hero{flex-direction:column;}.cl-hero-why{flex-basis:auto;width:100%;}.cl-hero-main{flex-basis:auto;min-width:0;}}
 
-/* Align hero with the main content column (this demo renders the hero as a
-   full-width band above <main>). */
-.cl-hero{max-width:960px;margin-left:auto;margin-right:auto;padding:0 1rem;}
+/* One content column for the hero, <main> and the end of the page after it: Further reading,
+   Related demos and the verse share its edges. */
+.page-column {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
 
 /* ===== Theme Toggle ===== */
 #theme-toggle {
@@ -198,40 +183,70 @@ body {
 
 /* ===== Main Content ===== */
 main {
-  max-width: 960px;
-  margin: 0 auto;
-  padding: 2rem 1rem 3rem;
+  padding-top: 0.5rem;
 }
 
-/* ===== Navigation ===== */
-.exhibit-nav {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-  justify-content: center;
-  margin-bottom: 2rem;
-  padding: 1rem;
-  background-color: var(--bg-secondary);
+/* ===== Exhibit strip ===== */
+/* A numbered jump menu to the thirteen sections, after the hero. Each cell draws its own top and
+   left border and the list draws the right and bottom edge. --border-strong is 4.35:1 on the page,
+   3.63:1 on a cell and 3.14:1 on a hovered cell (light: 3.68, 3.86 and 3.46). */
+.exhibit-strip { --strip-line: var(--border-strong); margin: 0 0 2rem; }
+.exhibit-strip > ol {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-right: 1px solid var(--strip-line);
+  border-bottom: 1px solid var(--strip-line);
   border-radius: 8px;
-  border: 1px solid var(--border);
+  overflow: hidden;
 }
-
-.exhibit-nav a {
-  color: var(--accent);
+.exhibit-strip > ol > li { display: flex; min-width: 0; }
+/* Thirteen cells: two rows of seven columns, the last cell filling the end of its row. */
+.exhibit-strip > ol > li:last-child { grid-column: span 2; }
+.exhibit-strip-item {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  min-width: 0;
+  min-height: 3.25rem;
+  margin: 0;
+  padding: .65rem .7rem;
+  border: 0 solid var(--strip-line);
+  border-top-width: 1px;
+  border-left-width: 1px;
+  border-bottom: 3px solid transparent;
+  border-radius: 0;
+  background-color: var(--bg-card);
+  color: var(--text-primary);
+  font: inherit;
+  font-size: .8rem;
+  line-height: 1.25;
+  text-align: left;
   text-decoration: none;
-  padding: 0.4rem 0.9rem;
-  border-radius: 6px;
-  font-size: 0.9rem;
-  transition: background 0.2s;
+  overflow-wrap: anywhere;
+  cursor: pointer;
 }
-
-.exhibit-nav a:hover {
-  background-color: var(--accent-dim);
-  /* On the --accent-dim tint, --accent measures 4.25:1 in the light theme — a
-     1.4.3 failure in the state a reader is in whenever the pointer is on a nav
-     link. --accent-on-dim is 6.23:1 light and 7.03:1 dark. */
-  color: var(--accent-on-dim);
+.exhibit-strip-num { display: block; margin-bottom: .2rem; color: var(--text-muted); font-size: .68rem; letter-spacing: .08em; }
+.exhibit-strip-item:hover { background-color: color-mix(in srgb, var(--accent) 8%, var(--bg-card)); }
+.exhibit-strip-item:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+.exhibit-strip-item[aria-current="true"] { border-bottom-color: var(--accent); }
+.exhibit-strip-item[aria-current="true"] .exhibit-strip-num { color: var(--accent); }
+@media (max-width: 760px) {
+  .exhibit-strip > ol { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .exhibit-strip > ol > li:last-child { grid-column: 1 / -1; }
 }
+/* Forced colours paint a transparent border, which would underline every cell. */
+@media (forced-colors: active) {
+  .exhibit-strip-item { border-bottom-color: Canvas; }
+  .exhibit-strip-item[aria-current="true"] { border-bottom-color: Highlight; }
+}
+/* A strip link lands its section just under the sticky top bar. */
+.exhibit { scroll-margin-top: 5rem; }
 
 /* ===== Exhibit Sections ===== */
 .exhibit {
@@ -704,7 +719,7 @@ button.copy-btn:hover {
 .sbox-grid th.sg-row-hot,
 .sbox-grid th.sg-col-hot {
   background-color: var(--accent-dim);
-  /* Same pair, same tint, same 4.25:1 in light as .exhibit-nav a:hover — but
+  /* --accent on this tint is 4.25:1 in the light theme (see --accent-on-dim) — but
      this one sits inside `#aria-sbox-grid`, which is aria-hidden, so BOTH the
      axe rule and the arithmetic walk skip it by convention. 1.4.3 governs what a
      sighted reader sees, and aria-hidden does not excuse it; the ratio was found
@@ -955,18 +970,39 @@ button.copy-btn:hover {
   }
 }
 
-/* ===== Footer ===== */
-footer {
-  text-align: center;
-  padding: 1.5rem;
-  font-size: 0.85rem;
-  /* De-emphasize via color, not opacity — opacity sinks contrast below WCAG AA. */
-  color: var(--text-muted);
-  margin-top: 2rem;
+/* ===== The end of the page: Further reading, Related demos, the verse ===== */
+#further-reading,
+.related-demos,
+.scripture-footer { box-sizing: border-box; }
+#further-reading {
+  margin: 2.5rem 0 1.5rem;
+  padding: 1.25rem 1.25rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background-color: var(--bg-card);
 }
-
-footer a {
+#further-reading h2,
+.related-demos h2 { margin: 0 0 .5rem; color: var(--text-primary); font-size: 1.3rem; line-height: 1.3; }
+#further-reading > p { margin: 0 0 .85rem; color: var(--text-muted); line-height: 1.55; }
+#further-reading ul { display: grid; gap: .65rem; margin: 0; padding-left: 1.25rem; }
+#further-reading li { line-height: 1.55; overflow-wrap: anywhere; }
+#further-reading a { color: var(--accent); text-decoration: underline; text-underline-offset: 0.12em; }
+.related-demos { margin: 0 0 1.5rem; }
+.related-demos ul { display: flex; flex-wrap: wrap; gap: .5rem; margin: 0; padding: 0; list-style: none; }
+.related-demos a {
+  display: inline-block;
+  padding: .4rem .75rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
   color: var(--accent);
+  text-decoration: none;
+}
+.related-demos a:hover,
+.related-demos a:focus-visible { border-color: var(--accent); text-decoration: underline; }
+.scripture-footer { margin: 0; padding: 1.25rem 0 2.5rem; border-top: 1px solid var(--border); color: var(--text-muted); text-align: center; }
+.scripture-footer p { margin: .35rem 0; line-height: 1.55; }
+@media (max-width: 480px) {
+  #further-reading { padding: 1rem .9rem .85rem; }
 }
 
 /* ===== Responsive ===== */

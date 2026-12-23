@@ -102,13 +102,15 @@ npm run dev
 
 ## Further reading
 
-The visible reading section sits outside `<main>`, before the footer. Its four RFC
+The visible reading section sits outside `<main>`, before Related demos and the footer. Its four RFC
 citations and this list are generated from `src/reading.json`; the build checks
 both copies. The existing sources for the other cipher panels and research notes
 remain in place. DOI metadata, years and editor roles were checked against
 Crossref and the RFC Editor on **21 December 2026 UTC**.
 
 <!-- BEGIN GENERATED FURTHER READING -->
+
+The research papers and specifications behind this lab: where each construction comes from, the attacks and analyses that test it, and the standards it follows. Each note says what that source adds to this lab.
 
 - **Camellia panel.** M. Matsui, J. Nakajima, S. Moriai. A Description of the Camellia Encryption Algorithm. RFC 3713, RFC Editor, 2004. [doi:10.17487/RFC3713](https://doi.org/10.17487/RFC3713). Appendix A supplies the published test vectors used in the panel.
 - **ARIA panel.** J. Lee, J. Lee, J. Kim, D. Kwon, C. Kim. A Description of the ARIA Encryption Algorithm. RFC 5794, RFC Editor, 2010. [doi:10.17487/RFC5794](https://doi.org/10.17487/RFC5794). Defines ARIA and its published test vectors.
@@ -123,11 +125,16 @@ invented. The [verification record](docs/doi-verification.json) records the scop
 This citation update does not complete the full literature/Accuracy rollout pass.
 
 ## Related Demos
-- [crypto-lab-world-hashes](https://systemslibrarian.github.io/crypto-lab-world-hashes/) — the hashing counterpart: SM3, Streebog, and Kupyna national hash standards.
-- [crypto-lab-aes-modes](https://systemslibrarian.github.io/crypto-lab-aes-modes/) — block-cipher modes (ECB/CBC/GCM) and why authenticated encryption matters.
-- [crypto-lab-iron-serpent](https://systemslibrarian.github.io/crypto-lab-iron-serpent/) — Serpent, another AES-finalist-class SPN block cipher.
-- [crypto-lab-chacha20-stream](https://systemslibrarian.github.io/crypto-lab-chacha20-stream/) — a modern stream cipher and the cost of nonce reuse.
-- [crypto-lab-ascon](https://systemslibrarian.github.io/crypto-lab-ascon/) — the NIST lightweight AEAD standard, a different design point.
+
+<!-- BEGIN GENERATED RELATED DEMOS -->
+
+- [World Hashes](https://systemslibrarian.github.io/crypto-lab-world-hashes/)
+- [AES Modes](https://systemslibrarian.github.io/crypto-lab-aes-modes/)
+- [Iron Serpent](https://systemslibrarian.github.io/crypto-lab-iron-serpent/)
+- [ChaCha20 Stream](https://systemslibrarian.github.io/crypto-lab-chacha20-stream/)
+- [Ascon](https://systemslibrarian.github.io/crypto-lab-ascon/)
+
+<!-- END GENERATED RELATED DEMOS -->
 
 ---
 

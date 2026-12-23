@@ -24,6 +24,7 @@ import {
   utf8ToBytes,
   xorBytes,
 } from './ciphers/utils';
+import { trackExhibitStrip } from './strip';
 
 const $ = <T extends HTMLElement>(id: string): T => {
   const el = document.getElementById(id);
@@ -1041,3 +1042,5 @@ $('penguin-run').addEventListener('click', runPenguin);
 penguinCipher.addEventListener('change', runPenguin);
 runPenguin();
 
+// ── Exhibit strip: underline the exhibit being read ──
+trackExhibitStrip();

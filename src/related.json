@@ -1,0 +1,7 @@
+[
+  { "id": "world-hashes", "title": "World Hashes" },
+  { "id": "aes-modes", "title": "AES Modes" },
+  { "id": "iron-serpent", "title": "Iron Serpent" },
+  { "id": "chacha20-stream", "title": "ChaCha20 Stream" },
+  { "id": "ascon", "title": "Ascon" }
+]
