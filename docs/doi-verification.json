@@ -1,6 +1,6 @@
 {
   "checkedUtc": "2026-12-21T01:51:02.784335+00:00",
-  "scope": "Bibliographic DOI, edition and attribution verification for the existing Camellia, ARIA, Kuznyechik and SEED cipher-specification references. No attack/hardness analysis or scientific review; full rollout states remain unchanged.",
+  "scope": "Bibliographic DOI, edition and attribution verification for the existing Camellia, ARIA, Kuznyechik and SEED cipher-specification references. No attack/hardness analysis or scientific review; full rollout states remain unchanged. On 2026-12-23 four research papers were added to Further reading (the Camellia design paper, Grover's search algorithm and two analyses of the Kuznyechik S-box); each was checked against its OpenAlex record (title, year, first author, and the abstract where OpenAlex has one), named in that record's metadataSource.",
   "catalogSearches": [
     "For all four RFCs: DOI column N1:N62480 and official source column K1:K62480 searched in bounded chunks; titles searched in B30001:B62480. Identities unresolved."
   ],
@@ -78,6 +78,74 @@
       "crossrefPages": null,
       "officialSource": "https://www.rfc-editor.org/info/rfc4269",
       "crossrefSource": "https://api.crossref.org/works/10.17487/RFC4269"
+    },
+    {
+      "catalogId": "CL20793",
+      "catalogIdentityStatus": "matched by DOI in the Master Catalog",
+      "doi": "10.1007/3-540-44983-3_4",
+      "title": "Camellia: A 128-Bit Block Cipher Suitable for Multiple Platforms — Design and Analysis",
+      "authors": [
+        "Kazumaro Aoki",
+        "Tetsuya Ichikawa",
+        "Masayuki Kanda",
+        "Mitsuru Matsui",
+        "Shiho Moriai",
+        "Junko Nakajima",
+        "Toshio Tokita"
+      ],
+      "year": 2001,
+      "venue": "Selected Areas in Cryptography (SAC 2000), Lecture Notes in Computer Science",
+      "publisher": "Springer",
+      "citation": "K. Aoki, T. Ichikawa, M. Kanda, M. Matsui, S. Moriai, J. Nakajima, T. Tokita. Camellia: A 128-Bit Block Cipher Suitable for Multiple Platforms — Design and Analysis. Selected Areas in Cryptography (SAC 2000), Springer, 2001.",
+      "checkedUtc": "2026-12-23",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1007/3-540-44983-3_4"
+    },
+    {
+      "catalogId": "CL10135",
+      "catalogIdentityStatus": "matched by DOI in the Master Catalog",
+      "doi": "10.1145/237814.237866",
+      "title": "A fast quantum mechanical algorithm for database search",
+      "authors": [
+        "Lov K. Grover"
+      ],
+      "year": 1996,
+      "venue": "Proceedings of the 28th Annual ACM Symposium on Theory of Computing (STOC '96)",
+      "publisher": "Association for Computing Machinery",
+      "citation": "L. K. Grover. A fast quantum mechanical algorithm for database search. Proceedings of the 28th Annual ACM Symposium on Theory of Computing (STOC '96), ACM, 1996.",
+      "checkedUtc": "2026-12-23",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1145/237814.237866"
+    },
+    {
+      "catalogId": "CL9797",
+      "catalogIdentityStatus": "matched by DOI in the Master Catalog",
+      "doi": "10.1007/978-3-662-49890-3_15",
+      "title": "Reverse-Engineering the S-Box of Streebog, Kuznyechik and STRIBOBr1",
+      "authors": [
+        "Alex Biryukov",
+        "Léo Perrin",
+        "Aleksei Udovenko"
+      ],
+      "year": 2016,
+      "venue": "Advances in Cryptology – EUROCRYPT 2016, Lecture Notes in Computer Science",
+      "publisher": "Springer",
+      "citation": "A. Biryukov, L. Perrin, A. Udovenko. Reverse-Engineering the S-Box of Streebog, Kuznyechik and STRIBOBr1. Advances in Cryptology – EUROCRYPT 2016, Springer, 2016.",
+      "checkedUtc": "2026-12-23",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1007/978-3-662-49890-3_15"
+    },
+    {
+      "catalogId": "CL2420",
+      "catalogIdentityStatus": "matched by DOI in the Master Catalog",
+      "doi": "10.46586/tosc.v2019.i1.302-329",
+      "title": "Partitions in the S-Box of Streebog and Kuznyechik",
+      "authors": [
+        "Léo Perrin"
+      ],
+      "year": 2019,
+      "venue": "IACR Transactions on Symmetric Cryptology, 2019(1)",
+      "publisher": "Ruhr University Bochum",
+      "citation": "L. Perrin. Partitions in the S-Box of Streebog and Kuznyechik. IACR Transactions on Symmetric Cryptology, 2019(1), 2019.",
+      "checkedUtc": "2026-12-23",
+      "metadataSource": "https://api.openalex.org/works/doi:10.46586/tosc.v2019.i1.302-329"
     }
   ]
 }
